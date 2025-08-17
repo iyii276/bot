@@ -1,6 +1,6 @@
 // GPT-powered AI Chatbot
 async function getAIResponse(input) {
-    const apiKey = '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'; // <-- Replace with your OpenAI API key
+    const apiKey = 'cuti0N7XNt6DamoaFfDs4A==Svx8R7cFdbqLB7mi'; // <-- Replace with your OpenAI API key
     const endpoint = 'https://api.openai.com/v1/chat/completions';
     const headers = {
         'Content-Type': 'application/json',
